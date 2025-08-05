@@ -1,0 +1,36 @@
+# Dependencies
+/node_modules
+/admin-app/node_modules
+/user-app/node_modules
+/admin-app copy/node_modules
+/user-app copy/node_modules
+
+
+# Supabase
+/supabase
+/admin-app/supabase
+/user-app/supabase
+/admin-app copy/supabase
+/user-app copy/supabase
+
+
+# Environment variables
+.env
+**/.env
+*.env
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+/dist
+/out
+/build
+
+# macOS
+.DS_Store
+
+# Claude
+.claude
